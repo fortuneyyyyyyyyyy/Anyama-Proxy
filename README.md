@@ -128,6 +128,6 @@ frontend/assets/               # logos et assets
 
 
 git add .
-git commit -m "la V2final terminerrrrrrr"
+git commit -m "la V2final terminerrrrrrrrr"
 
 git push -u origin main
