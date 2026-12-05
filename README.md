@@ -50,7 +50,7 @@ Render utilise `gunicorn app:app` et vérifie `/health`.
 
 ### Frontend Vercel
 
-Importer le dépôt. `vercel.json` à la racine expose automatiquement `frontend/index.html` et conserve la configuration des routes vers Render : `/api/*`, `/admin/*`, `/static/*` et `/health`. Le paramètre historique `frontend` comme **Root Directory** reste également valide via `frontend/vercel.json`.
+Importer le dépôt et choisir `frontend` comme **Root Directory**. Le frontend est statique et ne nécessite pas de build. `frontend/app.js` utilise des routes relatives et `frontend/vercel.json` relaie vers Render : `/api/*`, `/admin/*`, `/static/*` et `/health`.
 
 Les URLs publiques sont :
 
