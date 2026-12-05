@@ -7,6 +7,7 @@
     { "source": "/admin/:path*", "destination": "https://anyama-proxy.onrender.com/admin/:path*" },
     { "source": "/static/:path*", "destination": "https://anyama-proxy.onrender.com/static/:path*" },
     { "source": "/health", "destination": "https://anyama-proxy.onrender.com/health" },
+    { "source": "/favicon.ico", "destination": "/frontend/assets/favicon.ico" },
     { "source": "/:path*", "destination": "/frontend/:path*" }
   ],
   "headers": [
