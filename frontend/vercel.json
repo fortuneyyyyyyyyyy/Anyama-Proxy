@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "outputDirectory": ".",
   "rewrites": [
     { "source": "/favicon.ico", "destination": "/assets/favicon.ico" },
     { "source": "/api/:path*", "destination": "https://anyama-proxy.onrender.com/api/:path*" },
